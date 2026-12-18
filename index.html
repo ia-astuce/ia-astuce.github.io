@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Kit IA gratuit · astuce.ia</title><meta name="description" content="30 outils IA + 20 prompts pour gagner 1 heure par jour. Guide gratuit par @ia.astuce.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{background:#1b1918;color:#f4efe9;font-family:Inter,sans-serif;min-height:100vh;overflow-x:hidden}
+.blob{position:fixed;border-radius:50%;filter:blur(80px);z-index:0}.b1{width:420px;height:420px;background:#c2613d;opacity:.45;left:-140px;top:-120px}.b2{width:360px;height:360px;background:#b5562f;opacity:.3;right:-140px;bottom:-80px}
+main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:28px 22px 50px}
+.brand{font-weight:700;opacity:.85;font-size:15px}
+.kick{margin-top:30px;color:#f2a27f;font-weight:800;font-size:12px;letter-spacing:2px}
+h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:58px;line-height:.98;margin:10px 0 8px}h1 i,h2 i{color:#e8825a}
+.sub{font-size:18px;line-height:1.45;color:#dcd3cb}
+.cover{display:block;width:62%;margin:26px auto;border-radius:12px;box-shadow:0 30px 60px rgba(0,0,0,.55);transform:rotate(-3deg)}
+ul{list-style:none;margin:6px 0 24px}li{padding:9px 0 9px 30px;position:relative;font-size:15.5px;line-height:1.4;border-bottom:1px solid #2e2926}li:before{content:"✓";position:absolute;left:0;color:#e8825a;font-weight:900}
+form{background:#262220;border:1px solid #3a3532;border-radius:20px;padding:20px}
+label.f{font-weight:700;font-size:14px}input[type=email]{width:100%;margin:8px 0 14px;padding:15px 16px;border-radius:12px;border:1px solid #4a423d;background:#1b1918;color:#fff;font-size:16px}
+.ck{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;color:#cfc6be;margin-bottom:12px}.ck input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:#e8825a}
+button{width:100%;padding:16px;border:0;border-radius:14px;background:#e8825a;color:#1b1918;font-weight:900;font-size:17px;cursor:pointer}
+.legal{font-size:11.5px;color:#8f857e;line-height:1.5;margin-top:14px}.legal a{color:#b8aca3}
+.err{display:none;color:#ffb3a0;font-size:13px;margin-bottom:10px}
+.alt{margin-top:22px;text-align:center;font-size:14px;color:#b8aca3}.alt a{color:#f2a27f;font-weight:700}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div><main>
+<div class="brand">@ia.astuce</div>
+<div class="kick">GUIDE GRATUIT · 21 PAGES · PDF</div>
+<h1>Le Kit <i>IA</i></h1>
+<p class="sub">30 outils + 20 prompts prêts à copier pour gagner <b>1 heure par jour</b> grâce à l'IA. Même si tu débutes.</p>
+<img class="cover" src="cover.png" alt="Couverture du Kit IA">
+<ul><li>Les 30 outils IA qui font vraiment gagner du temps, classés par usage</li><li>Pour chaque outil : à quoi il sert + un premier essai concret</li><li>20 prompts à copier-coller : travail, études, quotidien, contenu</li><li>Informations vérifiées le 18 décembre 2026</li></ul>
+<form id="f" method="POST" action="">
+<label class="f" for="email">Ton adresse e-mail</label>
+<input type="email" id="email" name="EMAIL" placeholder="prenom@exemple.fr" required autocomplete="email">
+<label class="ck"><input type="checkbox" name="OPT_IN" value="1" id="optin"> <span>J'accepte de recevoir la newsletter astuce.ia : astuces et outils IA, tutoriels, nouveaux guides et formations, et offres commerciales. Désinscription en un clic dans chaque e-mail.</span></label>
+<div class="err" id="err">Coche la case pour recevoir le guide et la newsletter par e-mail, ou télécharge-le directement ci-dessous.</div>
+<input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off">
+<input type="hidden" name="locale" value="fr">
+<button type="submit">Recevoir le guide gratuit</button>
+<p class="legal">Tu recevras un e-mail pour confirmer ton inscription, puis le lien du guide. Tes données sont gérées par astuce.ia via Brevo, uniquement pour t'envoyer ces contenus. Tu peux te désinscrire à tout moment. <a href="confidentialite.html">Politique de confidentialité</a></p>
+</form>
+<p class="alt">Pas envie de donner ton e-mail ? <a href="Kit-IA-astuce-ia.pdf" download>Télécharger directement le PDF</a></p>
+</main>
+<script>
+// À REMPLACER : URL d'envoi du formulaire Brevo (champ "action" du code d'intégration Brevo, du type https://xxxx.sibforms.com/serve/XXXX)
+const BREVO_ACTION="";
+const f=document.getElementById('f');f.action=BREVO_ACTION;
+f.addEventListener('submit',e=>{if(!document.getElementById('optin').checked){e.preventDefault();document.getElementById('err').style.display='block';return}
+ if(!BREVO_ACTION){e.preventDefault();location.href='merci.html'}});
+</script></body></html>
